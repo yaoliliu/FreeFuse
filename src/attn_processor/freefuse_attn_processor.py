@@ -11,6 +11,8 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
+#
+# Modifications by the FreeFuse Team are licensed under MITNC-1.0 (see LICENSE).
 
 import inspect
 import os

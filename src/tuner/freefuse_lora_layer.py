@@ -11,6 +11,8 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
+#
+# Modifications by the FreeFuse Team are licensed under MITNC-1.0 (see LICENSE).
 from __future__ import annotations
 
 import math
@@ -49,7 +51,7 @@ VARIANT_KWARG_KEYS = ["alora_offsets"]
 
 #  ------------------------------------------------------------------------------------------
 #  Copyright (c) Microsoft Corporation. All rights reserved.
-#  Licensed under the MIT License (MIT). See LICENSE in the repo root for license information.
+#  Licensed under the MIT License (MIT). See LICENSES/MIT.txt in the repo root.
 #  ------------------------------------------------------------------------------------------
 
 

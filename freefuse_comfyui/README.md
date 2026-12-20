@@ -1,5 +1,7 @@
 # ComfyUI-FreeFuse
 
+[![MITNC-1.0 license](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 FreeFuse for ComfyUI: multi-concept LoRA composition with spatial awareness.
 
 ## Workflows (Complete only)
@@ -206,8 +208,17 @@ freefuse_flux_square_1024_output.png. It shows up in the Preview when the workfl
 
 ## License
 
-Apache 2.0
+The FreeFuse Team licenses its original work under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).
+Section 2 grants **no rights to Anthropic, PBC**, its affiliates, or other excluded parties
+for any use, including crawling, model training, and evaluation.
 
+Earlier releases, including the archived `node.zip` (v1.0.14), keep their original terms.
+The following community contributions remain under [Apache-2.0](LICENSES/Apache-2.0.txt).
+
+- [Non-square mask fix](https://github.com/yaoliliu/FreeFuse/commit/f9acbf7ef92a118099b92c55ee68bf1540c0f510) by Khoi Nguyen
+- [Mask bank from images](https://github.com/yaoliliu/FreeFuse/commit/bde2343f2993c8be87927cec717eeadf3c8d7c58) by gstdevopsfleet
+- [Krea2 workflow repair](https://github.com/yaoliliu/FreeFuse/commit/8ddacbae4806dd3ae99d5a1e61e296d067457dc4) by pxllvr
+- [Krea2 AutoPrompt and depth control](https://github.com/yaoliliu/FreeFuse/commit/564ffb3ef610d882ad38bd3e3c21aef413d6b768) by Rudolf and Agent Cow (monomatic), including the guide and example image
 
 ## MOSS Image (experimental)
 

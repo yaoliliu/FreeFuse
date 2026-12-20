@@ -9,6 +9,7 @@
 </p>
 
 [![arXiv](https://img.shields.io/badge/arXiv-2510.23515-b31b1b.svg)](https://arxiv.org/abs/2510.23515)
+[![MITNC-1.0 license](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ## 📌 TODO
 
@@ -172,3 +173,16 @@ https://github.com/user-attachments/assets/401615de-1685-4e76-8975-03529ce28443
 Global LoRAs on the left; automatic FreeFuse on the right, with the same prompt,
 seed and sampling settings. This preview is silent; the native workflow generates
 768 × 768 videos with 124 frames and audio. See the [H3 workflow and model setup](docs/minimax_h3.md).
+
+## License
+
+The FreeFuse Team licenses its original work under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).
+Section 2 grants **no rights to Anthropic, PBC**, its affiliates, or other excluded parties
+for any use, including crawling, model training, and evaluation.
+
+Earlier releases keep their original terms. Third-party code, model weights, and assets
+retain their own licenses.
+
+- In files adapted from [Apache-2.0](LICENSES/Apache-2.0.txt) projects, MITNC-1.0 covers only the FreeFuse Team's modifications. The vendored [MOSS Image code](src/vendor/moss_image.py) keeps its [upstream license](src/vendor/MOSS_IMAGE_LICENSE).
+- The [LoRA layer](src/tuner/freefuse_lora_layer.py) includes code under [Microsoft's MIT license](LICENSES/MIT.txt).
+- The [ComfyUI license notes](freefuse_comfyui/README.md#license) cover community contributions and the archived node package.
